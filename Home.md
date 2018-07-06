@@ -21,6 +21,7 @@ For multiple entries, upload your spreadsheet with the `Upload xlsx file` button
 
 A sample spreadsheet is available next to the `Upload xlsx file` button.
 
+Results can be shared simply by sharing the URL, e.g. the following link is the result for [register number=66942 and register place = Mount Lebanon](http://bsec-apps.net:3000/?register_number=66942&register_place=Mount+Lebanon&format=html&use_sample=)
 
 ## Troubleshooting
 
