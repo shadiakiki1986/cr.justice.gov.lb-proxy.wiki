@@ -33,17 +33,25 @@ Possible values for `status` are:
 - "for 66942 got 0 aliens": no signatories/proxyholders/etc were found
 - "multiple entries found": the program searched for the register number/place provided, but it could not narrow down the results to a single entry.
   - This happens when a register number/place is shared by multiple companies
-  - To fix this case, perform the search manually at http://cr.justice.gov.lb
-  - scroll down in the results to the specific company you're looking for
-  - make sure that the `register place` provided matches with what is typed in the search results
+- "multiple entries found after multi-page": same as "multiple entries found", but for the case where the search results span multiple pages (with around 20 results per page)
+- "entry not found": the search using register number/place did not return any results.
+- "entry not found after multi-page": like "entry not found" but for the case where the search results span multiple pages (with around 20 results per page)
+
+
+To fix a case of "no result" or "multiple results",
+- perform the search manually at http://cr.justice.gov.lb
+- scroll down in the results to the specific company you're looking for
+- make sure that the `register place` provided matches with what is typed in the search results
     - a common error is to see "جبل لبنان" in the search results, but have "Mount Lebanon" in the provided text
       - use the exact arabic text
       - some areas will be automatically translated from latin characters to arabic characters
+
 ```
     'mount lebanon': 'ﺞﺒﻟ ﻞﺒﻧﺎﻧ',
     'south lebanon': 'ﺎﻠﺠﻧﻮﺑ',
     'saida': 'ﺎﻠﺠﻧﻮﺑ',
     'beirut': 'ﺐﻳﺭﻮﺗ',
 ```
+
       - if it is the exact wording, then paste a longer section from the register place line in the search results
         - e.g. `جبل لبنان (ج) - الشكل التجاري: ش.م.ل، تاريخ التسجيل: 12/28/1999 12:00:00 AM`
